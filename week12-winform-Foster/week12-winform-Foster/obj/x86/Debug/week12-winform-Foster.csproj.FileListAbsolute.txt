@@ -1,0 +1,7 @@
+C:\Users\statio136\Desktop\week12-winform-Foster\week12-winform-Foster\bin\Debug\week12-winform-Foster.exe
+C:\Users\statio136\Desktop\week12-winform-Foster\week12-winform-Foster\bin\Debug\week12-winform-Foster.pdb
+C:\Users\statio136\Desktop\week12-winform-Foster\week12-winform-Foster\obj\x86\Debug\week12_winform_Foster.Form1.resources
+C:\Users\statio136\Desktop\week12-winform-Foster\week12-winform-Foster\obj\x86\Debug\week12_winform_Foster.Properties.Resources.resources
+C:\Users\statio136\Desktop\week12-winform-Foster\week12-winform-Foster\obj\x86\Debug\week12-winform-Foster.csproj.GenerateResource.Cache
+C:\Users\statio136\Desktop\week12-winform-Foster\week12-winform-Foster\obj\x86\Debug\week12-winform-Foster.exe
+C:\Users\statio136\Desktop\week12-winform-Foster\week12-winform-Foster\obj\x86\Debug\week12-winform-Foster.pdb
